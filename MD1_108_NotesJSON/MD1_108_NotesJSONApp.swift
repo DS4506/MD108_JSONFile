@@ -8,10 +8,7 @@
 import SwiftUI
 
 @main
-struct MD1_108_NotesJSONApp: App {
-    var body: some Scene {
-        WindowGroup {
-            ContentView()
-        }
-    }
-}
+struct MD1_108_NotesJSONApp: App { var body: some Scene {
+        WindowGroup { Text("Hello")}}}
+            
+        
